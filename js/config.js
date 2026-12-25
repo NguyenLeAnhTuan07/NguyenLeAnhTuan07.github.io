@@ -25,13 +25,13 @@ const CONFIG = {
       title: "GraphSieve: Geometry-Driven Post-Retrieval Defenses Against Knowledge Poisoning in GraphRAG and HybridRAG",
       conference: "TAIMMA 2027 - International Conference on Transformative Applied Informatics and Mixed-Methods Analytics, Kyoto, Japan (accepted)",
       desc: "Proposed a training-free geometric defense suite for GraphRAG and HybridRAG that needs no auxiliary LLM calls, with separate variants for Local Search, Global Search and hybrid retrieval. Evaluated on HotpotQA, Natural Questions and MS MARCO, where the hybrid variant lowers ASR@10 from 58.0–89.3% to 22.0–32.0%.",
-      links: []
+      links: [{ text: "View Conference", url: "https://www.taimma-conf.org/" }]
     },
     {
       title: "A Weighted Voting Ensemble Framework for Detecting Advanced Persistent Threat Network Traffic",
       conference: "VNICT 2026 - The 29th National Conference on Selected Issues of Information and Communication Technology, Hanoi",
       desc: "Proposed a weighted soft voting ensemble of Random Forest, XGBoost, LightGBM and MLP, with a decision threshold optimized by cross-validation to better detect minority attack traffic. Reaches 95.89% accuracy, 95.91% weighted F1-score and 97.94% PR-AUC on DAPT2020, outperforming all individual base classifiers.",
-      links: []
+      links: [{ text: "View Program", url: "https://vnict.vn/program-chuong-trinh.html" }]
     },
     {
       title: "Malicious Domain Detection Using Ensemble Machine Learning and Explainable Artificial Intelligence",
