@@ -27,7 +27,7 @@
       el('div', {},
         el('p', { class: 'conf' }, p.conference),
         el('p', {}, p.desc),
-        el('div', { class: 'links' }, ...p.links.map(l => el('a', { class: 'btn', ...out(l.url) }, l.text)))))));
+        ...(p.links.length ? [el('div', { class: 'links' }, ...p.links.map(l => el('a', { class: 'btn', ...out(l.url) }, l.text)))] : [])))));
   CONFIG.certifications.forEach(c => $('certs').append(
     el('a', { class: 'row cert', ...out(c.link) }, el('strong', {}, c.title), el('span', {}, `${c.issuer}, ${c.year}`), arrow())));
   $('mail').href = 'mailto:' + CONFIG.email;
@@ -187,7 +187,7 @@
     whoami: () => print('', `${CONFIG.profile.name}\n${CONFIG.profile.typedSubTexts[0]}\n${CONFIG.profile.location}`),
     skills: () => print('', CONFIG.skills.join('\n')),
     projects: () => projects.forEach((p, i) => print('', String(i + 1).padStart(2) + '  ', link(p.title, p.link))),
-    papers: () => CONFIG.publications.forEach(p => print('', link(p.title, p.links[0].url))),
+    papers: () => CONFIG.publications.forEach(p => print('', p.links.length ? link(p.title, p.links[0].url) : p.title)),
     certs: () => CONFIG.certifications.forEach(c => print('', link(c.title, c.link), `\n${c.issuer}, ${c.year}`)),
     contact: () => { print('', link(CONFIG.email, 'mailto:' + CONFIG.email)); CONFIG.contacts.forEach(c => print('', link(c.label, c.url))); },
     music: () => toggleMusic().then(on => print('', on ? 'Music on.' : 'Music off.')),

@@ -22,6 +22,24 @@ const CONFIG = {
 
   publications: [
     {
+      title: "GraphSieve: Geometry-Driven Post-Retrieval Defenses Against Knowledge Poisoning in GraphRAG and HybridRAG",
+      conference: "TAIMMA 2027 - International Conference on Transformative Applied Informatics and Mixed-Methods Analytics, Kyoto, Japan (accepted)",
+      desc: "Proposed a training-free geometric defense suite for GraphRAG and HybridRAG that needs no auxiliary LLM calls, with separate variants for Local Search, Global Search and hybrid retrieval. Evaluated on HotpotQA, Natural Questions and MS MARCO, where the hybrid variant lowers ASR@10 from 58.0–89.3% to 22.0–32.0%.",
+      links: []
+    },
+    {
+      title: "A Weighted Voting Ensemble Framework for Detecting Advanced Persistent Threat Network Traffic",
+      conference: "VNICT 2026 - The 29th National Conference on Selected Issues of Information and Communication Technology, Hanoi",
+      desc: "Proposed a weighted soft voting ensemble of Random Forest, XGBoost, LightGBM and MLP, with a decision threshold optimized by cross-validation to better detect minority attack traffic. Reaches 95.89% accuracy, 95.91% weighted F1-score and 97.94% PR-AUC on DAPT2020, outperforming all individual base classifiers.",
+      links: []
+    },
+    {
+      title: "Malicious Domain Detection Using Ensemble Machine Learning and Explainable Artificial Intelligence",
+      conference: "AISA 2026 - International Conference on Artificial Intelligence and Smart Applications",
+      desc: "Proposed a hybrid ensemble architecture with feature mapping and explainable AI, built on a dataset of over 2,200,000 samples and 50 core features. Reaches 92.21% macro and 92.60% weighted F1-score, with Permutation SHAP selected as the most reliable explanation method.",
+      links: []
+    },
+    {
       title: "IoT Malware Detection Using a Layered Architecture and Machine Learning",
       conference: "RET 2026 - International Conference on Research in Engineering and Technology",
       desc: "Proposed a layered architecture that decomposes classification into multiple stages, combining LightGBM and XGBoost with tier-specific feature engineering to improve detection of both dominant and minority classes.",
